@@ -937,8 +937,9 @@ client-key.pem   master.info     performance_schema  slave-relay-bin.000003
 [root@slave mysql]#
 
 ```
+Скриншот бинлога
+<img width="902" height="852" alt="image" src="https://github.com/user-attachments/assets/6af5c99b-9d04-44a7-bd32-16d8e5ef3efe" />
 
-![Uploading image.png…]()
 
 
 
